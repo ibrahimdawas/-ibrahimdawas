@@ -5,14 +5,13 @@ Solo developer based in Egypt 🇪🇬 — I turn ideas into working products, f
 
 ---
 
-### 🧑‍💻 About me
+###  About me
 
-- 🌐 Build full-stack web apps with **Laravel + React / Inertia.js**
-- 📱 Develop mobile apps with **Flutter** (currently polishing a personal finance app for Google Play)
-- 📡 Write systems & IoT tools in **Go** and **Python**: routers, sensors, real-time dashboards
-- 🦀 Currently rebuilding a legacy Arabic desktop ERP/POS in **Rust**
-- 🎓 CS graduate: compilers, ML, and low-level C are part of the toolkit
-- 🤝 Open to collaborating on practical, impactful projects
+-  Build full-stack web apps with **Laravel + React / Inertia.js**
+-  Develop mobile apps with **Flutter** (currently polishing a personal finance app for Google Play)
+-  Write systems & IoT tools in **Go** and **Python**: routers, sensors, real-time dashboards
+-  CS graduate: compilers, ML, and low-level C are part of the toolkit
+-  Open to collaborating on practical, impactful projects
 
 ---
 
@@ -51,10 +50,8 @@ Solo developer based in Egypt 🇪🇬 — I turn ideas into working products, f
 | [📡 Antenna Aligner](https://github.com/ibrahimdawas/antenna-aligner) | Single-binary tool that guides 4G antenna alignment using live Huawei router metrics, with a mobile-first real-time web UI (SSE) | Go |
 | [🔥 Smart Firefighter Backend](https://github.com/ibrahimdawas/flask_intgration) | Backend for a smart firefighting robot: sensor telemetry, fire detection, remote commands, alerts via FCM | Flask · Firebase |
 | [✍️ Arabic Handwriting Classifier](https://github.com/ibrahimdawas/Arabic-hand-writing) | Machine-learning notebook for classifying handwritten Arabic characters | Python · Jupyter |
-| [⚙️ Compiler Project](https://github.com/ibrahimdawas/compiler-project) | Lexical scanner for the TINY language built with Flex | C · Flex |
 
-**Also built:** [dawasgroup.ly](https://dawasgroup.ly), a company website for a building materials company (Laravel + React / Inertia.js)
-
+**Also built:** [dawasgroup.com](https://dawasgroup.com), a company website for a Factory for Plastic Sanitary products 
 ---
 
 ### 📊 GitHub Stats
